@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Pasta Primavera",
+    "ingredients": ["pasta", "tomato", "basil", "garlic", "olive oil"],
+    "time_minutes": 25
+  },
+  {
+    "title": "Chicken Stir Fry",
+    "ingredients": ["chicken", "soy sauce", "garlic", "vegetables"],
+    "time_minutes": 20
+  },
+  {
+    "title": "Veggie Omelette",
+    "ingredients": ["eggs", "milk", "spinach", "cheese"],
+    "time_minutes": 10
+  },
+  {
+    "title": "Avocado Toast",
+    "ingredients": ["bread", "avocado", "salt", "pepper"],
+    "time_minutes": 5
+  }
+]
